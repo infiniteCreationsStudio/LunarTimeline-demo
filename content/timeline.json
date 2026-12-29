@@ -1,0 +1,443 @@
+{
+  "title": "American Lunar Timeline",
+  "items": [
+    {
+      "id": "pioneer-4",
+      "date": "1959-03-01",
+      "title": "Pioneer 4",
+      "description": "Pioneer 4 was the first American spacecraft to escape Earth's gravity. Launched on March 3, 1959, it flew past the Moon and kept going, into an orbit around the Sun. For a space pioneer, it was tiny: a cone just 20 inches tall and 9 inches across at its base.\n\nThe probe measured radiation along the way. It also carried a light sensor, a first step toward a camera that could photograph the Moon. But Pioneer 4 passed about 37,000 miles away, too far for the sensor to work. Even so, it was a milestone. Of the 12 probes the United States sent toward the Moon between 1958 and 1963, it was the only success. It is still circling the Sun today.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/pioneer-4.mp4",
+        "poster": "content/media/Photos/pioneer-4.jpg",
+        "captions": "content/media/Captions/pioneer-4.vtt",
+        "alt": "The cone-shaped Pioneer 4 probe, striped gold and black."
+      }
+    },
+    {
+      "id": "ranger-4",
+      "date": "1962-04-01",
+      "title": "Ranger 4",
+      "description": "Ranger 4 was built to send pictures of the Moon back to Earth during its last 10 minutes of flight, right before it crashed into the surface. Soon after launch, its onboard computer failed. The solar panels never opened, the spacecraft could not follow commands, and it did not take a single picture.\n\nRanger 4 made history anyway. On April 26, 1962, it struck the far side of the Moon, the side that always faces away from Earth. It was the first American spacecraft to reach another world, and the first from any country to reach the Moon's far side. It would take NASA two more years, and three more tries, to get the close-up pictures it wanted.",
+      "media": {
+        "type": "image",
+        "src": "content/media/Photos/ranger-4.jpg",
+        "alt": "A Ranger spacecraft with a tall frame, a round dish antenna and solar panels, on a black background."
+      }
+    },
+    {
+      "id": "kennedys-speech",
+      "date": "1962-09-01",
+      "title": "Kennedy's Speech",
+      "description": "On September 12, 1962, President John F. Kennedy spoke to a crowd of 35,000 people in the football stadium at Rice University in Houston, Texas. He asked Americans to support a bold goal: landing a person on the Moon before the end of the 1960s.\n\nAt the time, the Soviet Union was ahead in space. A year earlier, Yuri Gagarin had become the first human to orbit Earth. Kennedy needed the public's support, and a great deal of money, for the Apollo program. \"We choose to go to the Moon in this decade and do the other things,\" he said, \"not because they are easy, but because they are hard.\" Less than seven years later, Apollo 11 landed.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/kennedys-speech.mp4",
+        "poster": "content/media/Photos/kennedys-speech.webp",
+        "captions": "content/media/Captions/kennedys-speech.vtt",
+        "alt": "President John F. Kennedy speaking at a podium with the presidential seal, in front of a crowd in a stadium."
+      }
+    },
+    {
+      "id": "ranger-7",
+      "date": "1964-07-01",
+      "title": "Ranger 7",
+      "description": "Ranger 7 gave the United States its first close-up look at the Moon. On July 31, 1964, NASA aimed the spacecraft straight at the surface and let it crash. Its six television cameras sent pictures back to Earth until the moment before impact.\n\nIn its last 17 minutes, Ranger 7 sent more than 4,300 pictures. They were about 1,000 times clearer than anything telescopes on Earth could show. The very last one captured details just 15 inches across. Scientists and engineers used the pictures to study the surface and to design a spacecraft that could land people on it. After 13 failures in a row, NASA finally had a Moon mission that did everything it was supposed to do.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/ranger-7.mp4",
+        "poster": "content/media/Photos/ranger-7.jpg",
+        "captions": "content/media/Captions/ranger-7.vtt",
+        "alt": "The Ranger 7 spacecraft, a tall silver body with two flat solar panels, on a black background."
+      }
+    },
+    {
+      "id": "surveyor-1",
+      "date": "1966-05-01",
+      "title": "Surveyor 1",
+      "description": "Surveyor 1 was the first American spacecraft to make a soft landing on the Moon. The Rangers before it had crashed on purpose. Surveyor 1 fired rockets to slow itself down, and on June 2, 1966, it settled onto its three legs. It worked on NASA's very first try.\n\nBefore this, some scientists worried that a lander might sink into deep, loose dust. Surveyor 1 showed that the ground was firm enough to hold one. The 10-foot-tall lander sent back more than 11,000 pictures and measured the temperature and the strength of the soil. Everything it learned helped NASA plan safe landings for the Apollo astronauts, who arrived three years later.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/surveyor-1.mp4",
+        "poster": "content/media/Photos/surveyor-1.webp",
+        "captions": "content/media/Captions/surveyor-1.vtt",
+        "alt": "A Surveyor lander standing on its three legs on a reddish, sandy surface."
+      }
+    },
+    {
+      "id": "lunar-orbiter-1",
+      "date": "1966-08-01",
+      "title": "Lunar Orbiter 1",
+      "description": "Lunar Orbiter 1 was the first American spacecraft to orbit the Moon. It launched on August 10, 1966, with one main job: to photograph smooth, safe places where Surveyor and Apollo spacecraft could land. It worked like a flying darkroom. It took pictures on film, developed the film on board, scanned it, and sent the images to Earth by radio.\n\nOn August 23, 1966, the spacecraft turned its camera toward home. It took the first picture of Earth ever made from the Moon's orbit, with our planet rising over the gray lunar horizon. Four more Lunar Orbiters followed within a year. Together, the five of them mapped 99 percent of the Moon's surface, including the far side.",
+      "media": {
+        "type": "video",
+        "src": "content/media/placeholder-video.mp4",
+        "poster": "content/media/Photos/lunar-orbiter-1.jpg",
+        "captions": "content/media/placeholder-video.vtt",
+        "alt": "The Lunar Orbiter spacecraft with its four solar panels spread out, a round dish antenna and a long boom."
+      }
+    },
+    {
+      "id": "apollo-1",
+      "date": "1967-01-01",
+      "title": "Apollo 1",
+      "description": "Apollo 1 was meant to be the first Apollo flight with astronauts on board. On January 27, 1967, the crew was inside the spacecraft on the launch pad, practicing the countdown, when a fire broke out in the cabin. It killed all three astronauts: Virgil \"Gus\" Grissom, Edward White and Roger Chaffee, shown from left to right in the photo.\n\nThe cabin was filled with pure oxygen, which made the fire spread fast, and the hatch could not be opened in time. NASA stopped flying astronauts for more than 20 months while it made the spacecraft safer, with a quick-opening hatch and materials that were harder to burn. The crew had chosen the name Apollo 1. NASA made it official in their honor.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-1.mp4",
+        "poster": "content/media/Photos/apollo-1.webp",
+        "captions": "content/media/Captions/apollo-1.vtt",
+        "alt": "The Apollo 1 crew in their spacesuits: Gus Grissom, Ed White and Roger Chaffee."
+      }
+    },
+    {
+      "id": "surveyor-3",
+      "date": "1967-04-01",
+      "title": "Surveyor 3",
+      "description": "Surveyor 3 was the first spacecraft to dig into the Moon. After it landed on April 20, 1967, it used a small scoop on a mechanical arm to scrape trenches up to 7 inches deep. It placed the soil in front of its television camera so scientists on Earth could study it. In all, it sent back 6,315 pictures.\n\nTwo and a half years later, Surveyor 3 had visitors. Apollo 12 astronauts Pete Conrad and Alan Bean landed about 600 feet away and walked over to it. They took its camera, its scoop and other parts home, so engineers could see what years on the Moon had done to them. It is still the only space probe that people have visited on another world.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/surveyor-3.mp4",
+        "poster": "content/media/Photos/surveyor-3.jpg",
+        "captions": "content/media/Captions/surveyor-3.vtt",
+        "alt": "The Surveyor 3 lander on the dusty surface of the Moon, photographed when Apollo 12 astronauts visited it."
+      }
+    },
+    {
+      "id": "explorer-35",
+      "date": "1967-07-01",
+      "title": "Explorer 35",
+      "description": "Explorer 35 went to the Moon to study the space around it. Launched on July 19, 1967, it measured dust, magnetic fields, X-rays and the solar wind, a stream of tiny charged particles that flows out from the Sun.\n\nIt found that the Moon is very different from Earth. Our planet has a strong magnetic field that steers most of the solar wind around it. The Moon has no such shield. The solar wind runs straight into its surface and leaves an empty space behind it, a bit like the calm water behind a large rock in a stream. Explorer 35 worked for six years, all the way through the Apollo Moon landings. NASA turned it off in June 1973, and it later crashed into the Moon.",
+      "media": {
+        "type": "video",
+        "src": "content/media/placeholder-video.mp4",
+        "poster": "content/media/Photos/explorer-35.jpg",
+        "captions": "content/media/placeholder-video.vtt",
+        "alt": "A black-and-white photo of two technicians working on the Explorer 35 spacecraft."
+      }
+    },
+    {
+      "id": "apollo-4",
+      "date": "1967-11-01",
+      "title": "Apollo 4",
+      "description": "Apollo 4 was the first flight of the Saturn V, the rocket that would carry astronauts to the Moon. It stood 363 feet tall, as high as a 36-story building. No one was on board when it lifted off on November 9, 1967. The launch was so loud that it rattled windows three miles away.\n\nNASA took a risk by testing everything at once. Engineers usually tried out a new rocket one stage at a time, but this flight used all three stages and a working spacecraft on the first try. The spacecraft came back into the atmosphere at about 25,000 miles per hour, as if returning from the Moon, and splashed down less than nine hours after launch. Everything had worked.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-4.mp4",
+        "poster": "content/media/Photos/apollo-4.jpg",
+        "captions": "content/media/Captions/apollo-4.vtt",
+        "alt": "A Saturn V rocket lifting off beside its red launch tower, with smoke billowing at its base."
+      }
+    },
+    {
+      "id": "surveyor-7",
+      "date": "1968-01-01",
+      "title": "Surveyor 7",
+      "description": "Surveyor 7 was the last of NASA's seven robotic Surveyor landers, and the fifth to land safely. The earlier ones had checked flat plains where Apollo astronauts might land. With that work done, scientists chose somewhere rougher: the hills near Tycho, a huge crater in the Moon's southern highlands.\n\nSurveyor 7 landed on January 10, 1968, and sent back 21,091 pictures. It also tested the soil and found less iron than in the flat plains. That was an early clue that the Moon's bright highlands and dark lowlands are made of different kinds of rock. In another experiment, its camera spotted two laser beams that scientists were aiming at it from Earth.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/surveyor-7.mp4",
+        "poster": "content/media/Photos/surveyor-7.jpg",
+        "captions": "content/media/Captions/surveyor-7.vtt",
+        "alt": "A black-and-white photo of a Surveyor lander being tested inside a building."
+      }
+    },
+    {
+      "id": "apollo-5",
+      "date": "1968-01-01",
+      "title": "Apollo 5",
+      "description": "Apollo 5 was the first flight of the lunar module, the lander that would carry astronauts down to the Moon. No one was on board. It launched on January 22, 1968, on the same rocket that had been meant for Apollo 1. The rocket had not been damaged in the fire.\n\nThe test did not go as planned. The lander's computer noticed that the craft was not speeding up fast enough, and it shut down the engine after just four seconds. In Houston, flight director Gene Kranz and his team quickly switched to a backup plan and finished the most important tests. The results were good enough that NASA canceled a second test flight, which saved time in the race to the Moon.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-5.mp4",
+        "poster": "content/media/Photos/apollo-5.jpg",
+        "captions": "content/media/Captions/apollo-5.vtt",
+        "alt": "A lunar module being lifted by a crane inside a tall assembly building as workers watch."
+      }
+    },
+    {
+      "id": "apollo-6",
+      "date": "1968-04-01",
+      "title": "Apollo 6",
+      "description": "Apollo 6 was the second and last test flight of the Saturn V rocket without a crew. It launched on April 4, 1968, and the trouble started early. About two minutes into the flight, the rocket began to shake up and down like a pogo stick. Panels tore away from the section below the spacecraft. Then two of the second stage's five engines shut down too soon.\n\nEven so, the spacecraft reached orbit. It splashed down safely about 10 hours after launch, 50 miles from its target. Engineers studied what had gone wrong and fixed it. They were so sure of their work that the next Saturn V carried people: the crew of Apollo 8, on their way to the Moon.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-6.mp4",
+        "poster": "content/media/Photos/apollo-6.jpg",
+        "captions": "content/media/Captions/apollo-6.vtt",
+        "alt": "A Saturn V rocket rising past its launch tower in a burst of flame and smoke, seen from above."
+      }
+    },
+    {
+      "id": "apollo-7",
+      "date": "1968-10-01",
+      "title": "Apollo 7",
+      "description": "Apollo 7 was the first Apollo mission to carry astronauts into space. It launched on October 11, 1968, almost 21 months after the fire that killed the Apollo 1 crew. Donn Eisele, Walter Schirra and Walter Cunningham, shown from left to right in the photo, spent almost 11 days circling Earth. That was longer than a trip to the Moon and back would take.\n\nTheir job was to prove that the redesigned command module was safe to live in and fly. They tested its engine, its guidance system and its radios, and practiced meeting up with another object in orbit. They also starred in the first live TV broadcasts by American astronauts in space. The flight went so well that NASA sent the next one to the Moon.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-7.mp4",
+        "poster": "content/media/Photos/apollo-7.jpg",
+        "captions": "content/media/Captions/apollo-7.vtt",
+        "alt": "The Apollo 7 crew in white spacesuits beside their spacecraft: Donn Eisele, Walter Schirra and Walter Cunningham."
+      }
+    },
+    {
+      "id": "apollo-8",
+      "date": "1968-12-01",
+      "title": "Apollo 8",
+      "description": "Apollo 8 carried the first people to the Moon. Frank Borman, Jim Lovell and William Anders launched on December 21, 1968, and circled the Moon ten times without landing. They were the first humans to see the Moon's far side, and the first to watch Earth rise over the lunar horizon.\n\nThe mission was a bold change of plans. It was supposed to test the lunar module near Earth, but the lander was not ready. So NASA decided to send the command module to the Moon without it. On Christmas Eve, the crew read the opening verses of the Book of Genesis on live television. At the time, it was the most watched TV broadcast in history. They splashed down on December 27.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-8.mp4",
+        "poster": "content/media/Photos/apollo-8.jpg",
+        "captions": "content/media/Captions/apollo-8.vtt",
+        "alt": "Earthrise: the blue Earth rising above the gray horizon of the Moon."
+      }
+    },
+    {
+      "id": "apollo-9",
+      "date": "1969-03-01",
+      "title": "Apollo 9",
+      "description": "Apollo 9 was a practice run for a Moon landing, done close to home. James McDivitt, David Scott and Rusty Schweickart launched on March 3, 1969, and spent 10 days in orbit around Earth. It was the first time astronauts flew the complete Apollo spacecraft, lunar module included.\n\nMcDivitt and Schweickart flew the lander, nicknamed Spider, more than 100 miles away from Scott in the command module, Gumdrop. Then they had to find their way back. It was a real test, because Spider had no heat shield and could not carry them home to Earth by itself. Schweickart also stepped outside to try the spacesuit and backpack that astronauts would wear on the Moon.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-9.mp4",
+        "poster": "content/media/Photos/apollo-9.jpg",
+        "captions": "content/media/Captions/apollo-9.vtt",
+        "alt": "An astronaut standing in the open hatch of the command module, with the blue Earth below."
+      }
+    },
+    {
+      "id": "apollo-10",
+      "date": "1969-05-01",
+      "title": "Apollo 10",
+      "description": "Apollo 10 was the dress rehearsal for the first Moon landing. In May 1969, Thomas Stafford, John Young and Gene Cernan did almost everything a landing crew would do, except land. Young stayed in orbit in the command module, nicknamed Charlie Brown. Stafford and Cernan flew the lunar module, Snoopy, down toward the surface.\n\nSnoopy came within 9 miles of the Moon. That was the point where a real landing would begin. Then it climbed back up to meet Charlie Brown. On the way home, the crew hit the atmosphere at 24,791 miles per hour, faster than any people had ever traveled. Two months later, Apollo 11 went all the way down.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-10.mp4",
+        "poster": "content/media/Photos/apollo-10.jpg",
+        "captions": "content/media/Captions/apollo-10.vtt",
+        "alt": "The Apollo 10 command module flying above the gray, cratered surface of the Moon."
+      }
+    },
+    {
+      "id": "apollo-11",
+      "date": "1969-07-01",
+      "title": "Apollo 11",
+      "description": "On July 20, 1969, people landed on the Moon for the first time. Neil Armstrong and Buzz Aldrin touched down in the lunar module, Eagle, while Michael Collins circled above in the command module, Columbia. They had met the goal President Kennedy set eight years earlier, and the United States had won the race to the Moon against the Soviet Union.\n\nHundreds of millions of people watched on TV as Armstrong climbed down the ladder. His words became some of the most famous ever spoken: \"That's one small step for man, one giant leap for mankind.\" He and Aldrin explored for about two and a half hours. They set up experiments, planted a flag, and collected 47 pounds of rock and soil.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-11.mp4",
+        "poster": "content/media/Photos/apollo-11.jpg",
+        "captions": "content/media/Captions/apollo-11.vtt",
+        "alt": "Buzz Aldrin in a white spacesuit standing on the Moon, with footprints in the dust around him."
+      }
+    },
+    {
+      "id": "apollo-12",
+      "date": "1969-11-01",
+      "title": "Apollo 12",
+      "description": "Apollo 12 had a rough start. On November 14, 1969, lightning struck the rocket twice in the first minute after launch and scrambled the instruments. The crew flipped a little-used switch to its backup setting, the readings came back, and the mission went on.\n\nThe landing was much smoother. Pete Conrad and Alan Bean set down within walking distance of Surveyor 3, a robotic lander that had been on the Moon since 1967. It proved that astronauts could land right where they aimed. While Dick Gordon orbited above, Conrad and Bean spent more than seven hours outside on two moonwalks. They brought home parts of Surveyor 3 and 75 pounds of rock and soil.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-12.mp4",
+        "poster": "content/media/Photos/apollo-12.jpg",
+        "captions": "content/media/Captions/apollo-12.vtt",
+        "alt": "An astronaut climbing down the ladder of the gold-wrapped lunar module onto the Moon."
+      }
+    },
+    {
+      "id": "apollo-13",
+      "date": "1970-04-01",
+      "title": "Apollo 13",
+      "description": "Apollo 13 was supposed to be the third Moon landing. Instead, it became a fight to get home. Two days after the launch on April 11, 1970, an oxygen tank exploded. The command module began to lose its power, its water and its air.\n\nJim Lovell, Jack Swigert and Fred Haise moved into the lunar module and used it as a lifeboat. It had been built to support two people for about two days. Now it had to keep three people alive for four. They swung around the Moon and headed back to Earth in a cold, dark cabin, while teams in Houston worked out how to save power and clean the air. They splashed down safely on April 17. The 1995 movie Apollo 13 tells their story.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-13.mp4",
+        "poster": "content/media/Photos/apollo-13.jpg",
+        "captions": "content/media/Captions/apollo-13.vtt",
+        "alt": "The damaged Apollo 13 service module drifting in space, with a panel blown off its side."
+      }
+    },
+    {
+      "id": "apollo-14",
+      "date": "1971-01-01",
+      "title": "Apollo 14",
+      "description": "Apollo 14 took NASA back to the Moon after the close call of Apollo 13. It launched on January 31, 1971, with changes that made the spacecraft safer. Its commander was Alan Shepard, who had become the first American in space nearly ten years before.\n\nThe crew had to solve two serious problems before they could land: trouble docking with the lunar module, and a faulty signal that could have called off the landing. Then Shepard and Edgar Mitchell touched down in the Moon's highlands while Stuart Roosa orbited above. They used a two-wheeled cart to carry their tools and collected 94 pounds of rock and soil. Before leaving, Shepard hit two golf balls with a homemade club.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-14.mp4",
+        "poster": "content/media/Photos/apollo-14.jpg",
+        "captions": "content/media/Captions/apollo-14.vtt",
+        "alt": "An astronaut on the Moon beside a two-wheeled equipment cart, with the gray horizon behind."
+      }
+    },
+    {
+      "id": "apollo-15",
+      "date": "1971-07-01",
+      "title": "Apollo 15",
+      "description": "Apollo 15 brought the first car to the Moon. The Lunar Roving Vehicle was an electric buggy that rode folded up on the side of the lander. With it, David Scott and James Irwin could explore much farther than earlier crews. They drove more than 17 miles near a long, winding valley called Hadley Rille, while Alfred Worden studied the Moon from orbit.\n\nThe mission lasted from July 26 to August 7, 1971, and focused more on science than any before it. Scott and Irwin spent 18½ hours outside and collected 170 pounds of rock and soil. One piece, called the Genesis Rock, is more than 4 billion years old. Scott also dropped a hammer and a feather. With no air to slow the feather, they landed together.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-15.mp4",
+        "poster": "content/media/Photos/apollo-15.jpg",
+        "captions": "content/media/Captions/apollo-15.vtt",
+        "alt": "An astronaut saluting beside the American flag, with the lunar module, the rover and a mountain behind."
+      }
+    },
+    {
+      "id": "apollo-16",
+      "date": "1972-04-01",
+      "title": "Apollo 16",
+      "description": "In April 1972, John Young and Charles Duke landed in the Descartes Highlands, a rugged part of the Moon that no one had explored. They almost did not get the chance. A problem with the main engine delayed the landing by six hours, and NASA came close to calling it off. Ken Mattingly stayed in orbit above.\n\nScientists picked the site because they expected to find rock made by volcanoes. The astronauts found something else: rock that had been smashed and melted by meteorites. That changed what scientists believed about how the highlands formed. Young and Duke spent nearly three days on the surface. They walked and worked outside for more than 20 hours and drove their rover 16.6 miles.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-16.mp4",
+        "poster": "content/media/Photos/apollo-16.jpg",
+        "captions": "content/media/Captions/apollo-16.vtt",
+        "alt": "The Lunar Roving Vehicle on a wide gray plain, near a large boulder."
+      }
+    },
+    {
+      "id": "apollo-17",
+      "date": "1972-12-01",
+      "title": "Apollo 17",
+      "description": "Apollo 17 was the last Apollo mission, and no one has walked on the Moon since. In December 1972, Gene Cernan and Harrison Schmitt explored a deep valley called Taurus-Littrow. Ronald Evans stayed in orbit with five mice that were part of an experiment. Schmitt was the first professional geologist to visit the Moon.\n\nThey spent 75 hours on the surface, longer than any other crew, and brought back 254 pounds of rock and soil, the most ever. Schmitt even found a patch of orange soil, left by a volcano early in the Moon's history. NASA had planned more landings. But with the race to the Moon won, budgets were cut, and the agency turned to building the Space Shuttle.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/apollo-17.mp4",
+        "poster": "content/media/Photos/apollo-17.jpg",
+        "captions": "content/media/Captions/apollo-17.vtt",
+        "alt": "An astronaut standing beside a huge split boulder on the Moon, with the rover far behind."
+      }
+    },
+    {
+      "id": "explorer-49",
+      "date": "1973-06-01",
+      "title": "Explorer 49",
+      "description": "Explorer 49 used the Moon as a shield. The spacecraft was built to pick up faint radio waves from the Sun, the planets and our galaxy. Near Earth, those signals are hard to hear, because our own planet gives off so much radio noise. In orbit around the Moon, Explorer 49 could get away from it, especially when it passed behind the far side.\n\nNASA launched the 723-pound satellite on June 10, 1973. In lunar orbit, it rolled out four thin antennas in the shape of a giant X. Each one was 750 feet long, which made it one of the largest spacecraft ever flown. NASA last heard from it in August 1977. It was the last American mission to the Moon for 21 years.",
+      "media": {
+        "type": "image",
+        "src": "content/media/Photos/explorer-49.jpg",
+        "alt": "An illustration of Explorer 49 near the Moon, with long thin antennas reaching out in an X shape."
+      }
+    },
+    {
+      "id": "lunar-prospector",
+      "date": "1998-01-01",
+      "title": "Lunar Prospector",
+      "description": "Lunar Prospector was a small spacecraft with a big question to answer: Is there water on the Moon? NASA launched it in January 1998, and for 19 months it circled over the Moon's north and south poles. It carried no camera. Instead, its instruments mapped what the surface is made of, along with the Moon's gravity and its weak magnetic fields.\n\nNear both poles, it found signs of hydrogen, one of the two ingredients of water. That was a strong hint of ice, hidden in deep craters where sunlight never reaches. On July 31, 1999, NASA crashed the spacecraft into a crater near the south pole, hoping to kick up some water. None was seen, so the search was left to later missions.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/lunar-prospector.mp4",
+        "poster": "content/media/Photos/lunar-prospector.png",
+        "captions": "content/media/Captions/lunar-prospector.vtt",
+        "alt": "An illustration of Lunar Prospector, a small drum-shaped spacecraft with three long instrument booms."
+      }
+    },
+    {
+      "id": "lunar-reconnaissance-orbiter",
+      "date": "2009-06-01",
+      "title": "Lunar Reconnaissance Orbiter",
+      "description": "The Lunar Reconnaissance Orbiter, or LRO, has been circling the Moon since June 2009. It was designed to last one year, but it is still at work. LRO has made a detailed 3-D map of the Moon, and it studies the temperatures and radiation that future astronauts will face. NASA uses its data to find safe landing sites and useful resources, such as ice near the poles.\n\nIts sharpest pictures show things as small as a coffee table. They even show the Apollo landing sites. The landers, the equipment and the trails of the astronauts' footprints are all still there. The Moon has no wind or rain to wear them away, so they have lasted for more than 50 years.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/lunar-reconnaissance-orbiter.mp4",
+        "poster": "content/media/Photos/lunar-reconnaissance-orbiter.jpg",
+        "captions": "content/media/Captions/lunar-reconnaissance-orbiter.vtt",
+        "alt": "An illustration of the Lunar Reconnaissance Orbiter, with its solar panel and dish antenna, above the Moon."
+      }
+    },
+    {
+      "id": "lcross",
+      "date": "2009-06-01",
+      "title": "LCROSS",
+      "description": "LCROSS went to the Moon to crash. The Lunar Crater Observation and Sensing Satellite was built to find out if ice is hiding in craters that never see sunlight. It launched on June 18, 2009, on the same rocket as the Lunar Reconnaissance Orbiter.\n\nOn October 9, 2009, LCROSS let its empty rocket stage slam into Cabeus, a dark crater near the Moon's south pole. The crash threw up a cloud of dust and gas. LCROSS flew through the cloud, measured what was in it, and sent the data to Earth. About four minutes later, it crashed too. The results showed that there is water ice in the crater. Someday, astronauts might turn ice like this into drinking water, air and rocket fuel.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/lcross.mp4",
+        "poster": "content/media/Photos/lcross.jpg",
+        "captions": "content/media/Captions/lcross.vtt",
+        "alt": "An illustration of the LCROSS spacecraft flying toward the Moon with the spent rocket stage it carried."
+      }
+    },
+    {
+      "id": "grail",
+      "date": "2011-09-01",
+      "title": "GRAIL",
+      "description": "GRAIL was a pair of small spacecraft that worked as a team. NASA launched them together on September 10, 2011, and they reached the Moon about a day apart, on New Year's Eve and New Year's Day. Fourth graders in Bozeman, Montana, won a contest to name them. They chose Ebb and Flow, because the Moon's gravity causes the tides.\n\nOne spacecraft followed the other around the Moon, and they constantly measured the gap between them. Wherever gravity was a little stronger, the gap changed, sometimes by less than the width of a hair. Those tiny changes made the most detailed gravity map of any world at that time. It showed that the Moon's crust is badly cracked, and much thinner than scientists had thought.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/grail.mp4",
+        "poster": "content/media/Photos/grail.jpg",
+        "captions": "content/media/Captions/grail.vtt",
+        "alt": "An illustration of the two GRAIL spacecraft flying one behind the other above the surface of the Moon."
+      }
+    },
+    {
+      "id": "ladee",
+      "date": "2013-09-01",
+      "title": "LADEE",
+      "description": "LADEE studied something many people do not know the Moon has: an atmosphere. It is so thin that you could never breathe it or feel it. Short for Lunar Atmosphere and Dust Environment Explorer, LADEE launched from Virginia in September 2013 and flew around the Moon's equator.\n\nIts instruments found helium, neon and argon in the thin air. They also found a faint cloud of dust that always surrounds the Moon, kicked up by tiny space rocks hitting the surface. LADEE tested new technology too. It used a laser beam to send data home faster than any spacecraft at the Moon had done before. On April 18, 2014, NASA ended the mission by crashing it into the far side.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/ladee.mp4",
+        "poster": "content/media/Photos/ladee.jpg",
+        "captions": "content/media/Captions/ladee.vtt",
+        "alt": "An illustration of the LADEE spacecraft, a long box covered in solar cells, firing its thrusters near the Moon."
+      }
+    },
+    {
+      "id": "capstone",
+      "date": "2022-06-01",
+      "title": "CAPSTONE",
+      "description": "CAPSTONE is a spacecraft the size of a microwave oven. It launched on June 28, 2022, and reached the Moon that November to test a path no spacecraft had flown before: a long, stretched-out loop that is balanced between the pull of Earth and the pull of the Moon. NASA had chosen that path for Gateway, a space station near the Moon that has since been canceled.\n\nCAPSTONE also tested a new way to navigate. By trading signals with the Lunar Reconnaissance Orbiter, it could work out where it was without help from Earth. Its main mission was planned to last six months, but NASA kept using it until June 2026. Advanced Space, the Colorado company that owns it, still uses it to test new technology.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/capstone.mp4",
+        "poster": "content/media/Photos/capstone.jpg",
+        "captions": "content/media/Captions/capstone.vtt",
+        "alt": "An illustration of the CAPSTONE spacecraft, a small box with two long solar panels, flying near the Moon."
+      }
+    },
+    {
+      "id": "artemis-i",
+      "date": "2022-11-01",
+      "title": "Artemis I",
+      "description": "Artemis I was the first test flight of the rocket and spacecraft built to take astronauts back to the Moon. On November 16, 2022, NASA's Space Launch System rocket lifted off with an Orion spacecraft on top. No people were on board. Instead, Orion carried test dummies fitted with sensors.\n\nOrion flew close to the Moon, then into a wide orbit that took it more than 268,000 miles from Earth. No spacecraft built for people had ever gone so far. The hardest test came last. On December 11, Orion hit the atmosphere at about 25,000 miles per hour. Its heat shield protected it all the way to a splashdown in the Pacific Ocean. The next Orion to fly, on Artemis II, would carry a crew.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/artemis-i.mp4",
+        "poster": "content/media/Photos/artemis-i.jpg",
+        "captions": "content/media/Captions/artemis-i.vtt",
+        "alt": "Part of the Orion spacecraft and one of its solar wings, with the Moon behind."
+      }
+    },
+    {
+      "id": "artemis-ii",
+      "date": "2026-04-01",
+      "title": "Artemis II",
+      "description": "In April 2026, Artemis II carried people to the Moon for the first time since 1972. Reid Wiseman, Victor Glover, Christina Koch and Canadian astronaut Jeremy Hansen flew around the Moon and back in an Orion spacecraft they named Integrity. Glover was the first person of color to make the trip, Koch the first woman, and Hansen the first person from outside the United States.\n\nAt their farthest, they were 252,756 miles from Earth, breaking the distance record set by Apollo 13. They also photographed a solar eclipse as the Moon covered the Sun. The Space Foundation Discovery Center celebrated by showing the launch live and displaying an exhibit about Artemis II and Apollo 8.",
+      "media": {
+        "type": "video",
+        "src": "content/media/placeholder-video.mp4",
+        "poster": "content/media/Photos/artemis-ii.jpg",
+        "captions": "content/media/placeholder-video.vtt",
+        "alt": "The Moon covering the Sun during the solar eclipse the Artemis II crew photographed, ringed by glowing light."
+      }
+    },
+    {
+      "id": "artemis-iii",
+      "date": "2027-06-01",
+      "title": "Artemis III",
+      "description": "Artemis III is the next step in NASA's plan to return astronauts to the Moon, and it will stay close to home. The plan is for a Space Launch System rocket to carry four astronauts from Florida into orbit around Earth in 2027. The crew, from left to right in the photo, is Luca Parmitano, Andre Douglas, Randy Bresnik and Frank Rubio.\n\nIn orbit, they will practice meeting and docking with test versions of two new Moon landers, built by Blue Origin and SpaceX. Future crews will need to do the same thing near the Moon before they can land. Artemis III was once going to be the landing itself. NASA changed the plan in February 2026, and the first landing is now the goal of Artemis IV.",
+      "media": {
+        "type": "video",
+        "src": "content/media/Videos/artemis-iii.mp4",
+        "poster": "content/media/Photos/artemis-iii.jpg",
+        "captions": "content/media/Captions/artemis-iii.vtt",
+        "alt": "The Artemis III crew in orange flight suits: Luca Parmitano, Andre Douglas, Randy Bresnik and Frank Rubio."
+      }
+    }
+  ]
+}
